@@ -1,0 +1,5 @@
+msfadmin
+user
+administrator
+guest
+service

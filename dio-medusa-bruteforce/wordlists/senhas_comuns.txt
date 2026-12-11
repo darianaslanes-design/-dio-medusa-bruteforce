@@ -1,0 +1,11 @@
+123456
+password
+admin
+admin123
+root
+toor
+qwerty
+letmein
+12345678
+password123
+dvwa

@@ -1,0 +1,10 @@
+123456
+password
+msfadmin
+admin
+root
+toor
+12345678
+qwerty
+letmein
+ftp
